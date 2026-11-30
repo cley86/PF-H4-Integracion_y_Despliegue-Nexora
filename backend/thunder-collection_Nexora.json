@@ -1,0 +1,321 @@
+{
+  "client": "Thunder Client",
+  "collectionName": "Nexora Hito 3",
+  "dateExported": "2026-11-29T00:00:00.000Z",
+  "version": "1.2",
+  "folders": [],
+  "requests": [
+    {
+      "_id": "9a090d68-2668-4a34-8f3a-56cb9950dae3",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "POST /users",
+      "url": "http://localhost:3000/api/users",
+      "method": "POST",
+      "sortNum": 10000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"name\": \"Demo\",\n  \"email\": \"demo@example.com\",\n  \"password\": \"Demo12345\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "298bc679-477d-41e1-b6cc-3f492bfc8120",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "POST /login",
+      "url": "http://localhost:3000/api/login",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"email\": \"demo@example.com\",\n  \"password\": \"Demo12345\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "356b85f1-0de8-44b1-babd-bda0f9c603da",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "GET /users/me",
+      "url": "http://localhost:3000/api/users/me",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "b48a17f1-6d43-4a7a-8571-0771469a6f3f",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "PATCH /users/me",
+      "url": "http://localhost:3000/api/users/me",
+      "method": "PATCH",
+      "sortNum": 40000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"contact_consent\": true\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "a1bd1ba8-1ca7-43e9-96c3-c42ec8363e8b",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "GET /categories",
+      "url": "http://localhost:3000/api/categories",
+      "method": "GET",
+      "sortNum": 50000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "e5f722ea-e1bc-40a7-bd92-865f62453b6f",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "GET /posts",
+      "url": "http://localhost:3000/api/posts",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "052fc2f3-04ad-4f83-a44c-60f98cbc8355",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "POST /posts",
+      "url": "http://localhost:3000/api/posts",
+      "method": "POST",
+      "sortNum": 70000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"title\": \"Laptop\",\n  \"description\": \"16 GB RAM\",\n  \"price\": 650,\n  \"category_id\": 1,\n  \"condition\": \"usado\",\n  \"image_url\": \"https://example.com/laptop.jpg\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "37c62b1e-984c-4b84-ba30-cbeded79e9e4",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "GET /posts/1",
+      "url": "http://localhost:3000/api/posts/1",
+      "method": "GET",
+      "sortNum": 80000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "f37b45e7-7ea9-4f6c-b3a4-4a772a758bd8",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "PUT /posts/1",
+      "url": "http://localhost:3000/api/posts/1",
+      "method": "PUT",
+      "sortNum": 90000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"title\": \"Laptop\",\n  \"description\": \"16 GB RAM\",\n  \"price\": 650,\n  \"category_id\": 1,\n  \"condition\": \"usado\",\n  \"image_url\": \"https://example.com/laptop.jpg\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "047a87cf-9beb-49f5-a5c3-529defdda6af",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "GET /users/me/posts",
+      "url": "http://localhost:3000/api/users/me/posts",
+      "method": "GET",
+      "sortNum": 100000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "85543635-b3b2-4a32-af30-00061b89078b",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "POST /favorites",
+      "url": "http://localhost:3000/api/favorites",
+      "method": "POST",
+      "sortNum": 110000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        },
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "params": [],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"post_id\": 1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "18b8ce64-48ad-4eec-8a8a-dd1c50804af0",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "GET /favorites",
+      "url": "http://localhost:3000/api/favorites",
+      "method": "GET",
+      "sortNum": 120000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "6506d75a-7fb5-4bb8-b510-82190d62d1c4",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "DELETE /favorites/1",
+      "url": "http://localhost:3000/api/favorites/1",
+      "method": "DELETE",
+      "sortNum": 130000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    },
+    {
+      "_id": "e0a081cc-4280-4145-8f36-749f7f3cab8f",
+      "colId": "4c923a39-ffee-49d4-96d4-d4ba17841c87",
+      "containerId": "",
+      "name": "DELETE /posts/1",
+      "url": "http://localhost:3000/api/posts/1",
+      "method": "DELETE",
+      "sortNum": 140000,
+      "created": "2026-11-29T00:00:00.000Z",
+      "modified": "2026-11-29T00:00:00.000Z",
+      "headers": [
+        {
+          "name": "Authorization",
+          "value": "Bearer TOKEN_AQUI"
+        }
+      ],
+      "params": [],
+      "tests": []
+    }
+  ]
+}

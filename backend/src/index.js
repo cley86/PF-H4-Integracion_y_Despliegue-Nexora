@@ -1,0 +1,3 @@
+import 'dotenv/config';import {migrate} from './init.js';import {createPool} from './db.js';import {createApp} from './app.js';
+const db=createPool();await db.query('SELECT 1');if(process.env.AUTO_MIGRATE==='true')await migrate(db);const app=createApp({db,secret:process.env.JWT_SECRET,origins:process.env.CORS_ORIGINS?.split(',').map(s=>s.trim()).filter(Boolean)});const server=app.listen(Number(process.env.PORT||3000),'0.0.0.0',()=>console.log('Nexora API disponible en puerto '+(process.env.PORT||3000)));
+for(const signal of ['SIGINT','SIGTERM'])process.once(signal,()=>server.close(async()=>{await db.end();process.exit(0);}));

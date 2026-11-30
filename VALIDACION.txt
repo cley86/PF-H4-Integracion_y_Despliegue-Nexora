@@ -1,0 +1,28 @@
+Nexora — validación local del Hito 4
+29 de noviembre de 2026 (El Salvador)
+
+Entorno: Node.js 22, PostgreSQL 16 y Chromium. Se compiló el cliente en
+modo producción y se conectó a la API real mediante dos orígenes HTTPS
+locales y un certificado de prueba. La suite de API usó una base aislada.
+
+Resultados:
+- Compilación Vite correcta (JS, CSS y recursos estáticos).
+- Frontend: 1/1 prueba automatizada de mock.
+- Backend: 9/9 pruebas con Jest/Supertest y PostgreSQL.
+- /health: 200 y database=connected; preflight del cliente: 204.
+- verify.sql: cuatro tablas de negocio, una migración y nueve categorías.
+  La segunda ejecución de la migración finalizó correctamente.
+- Chromium: carga de portada y recursos, anchos 390/768/1440 px y acceso
+  directo a /login y /marketplace, con redirección si falta sesión.
+- Chromium y SQL: registro, credenciales inválidas, login válido, creación
+  y edición de publicaciones, búsqueda, filtro de condición, vista de
+  detalle, alta y baja de favoritos, perfil y consentimiento de contacto.
+- La publicación editada, el favorito y el perfil se recuperaron tras
+  cerrar sesión y también en un segundo contexto del navegador.
+- El borrado desde la interfaz eliminó la publicación y el favorito asociado
+  en PostgreSQL. Se retiraron las cuentas de prueba del entorno local.
+
+Producción pendiente: publicar los tres servicios, verificar las rutas
+directas y CORS en sus dominios definitivos, repetir los flujos desde el
+cliente público, ejecutar verify.sql contra PostgreSQL online y registrar
+las evidencias en EVIDENCIAS.md. La entrega es la URL HTTPS del cliente.

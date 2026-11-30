@@ -1,0 +1,6 @@
+npm init -y: ejecutado
+node --check: todos los archivos JS correctos
+npm ping: EAI_AGAIN registry.npmjs.org
+PostgreSQL/psql: no disponible
+Jest/Supertest: NO EJECUTADO
+Thunder Client: NO EJECUTADO
