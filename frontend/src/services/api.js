@@ -1,6 +1,6 @@
 import axios from 'axios';import {mock} from './mock';
 export const isMock=import.meta.env.DEV&&import.meta.env.VITE_USE_MOCK==='true';
-const baseURL=import.meta.env.VITE_API_URL||'http://localhost:3000/api';
+const baseURL=import.meta.env.VITE_API_URL||'https://nexora-api-0jno.onrender.com/api';
 if(import.meta.env.PROD&&(!import.meta.env.VITE_API_URL||!baseURL.startsWith('https://')))throw new Error('Configura VITE_API_URL HTTPS antes de desplegar');
 const client=axios.create({baseURL,timeout:90000});let token=null;
 client.interceptors.request.use(config=>{if(token)config.headers.Authorization=`Bearer ${token}`;return config});
